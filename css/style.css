@@ -1,0 +1,96 @@
+ body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+        }
+        /* Sidebar */
+        #sidebar {
+            min-height: 100vh;
+            background-color: #343a40;
+            color: white;
+        }
+        #sidebar .nav-link {
+            color: #adb5bd;
+        }
+        #sidebar .nav-link.active {
+            background-color: #495057;
+            color: #fff;
+        }
+        #sidebar .nav-link:hover {
+            color: #fff;
+        }
+        /* Top Navbar */
+        .top-navbar {
+            background-color: #fff;
+            border-bottom: 1px solid #dee2e6;
+        }
+        .top-navbar .nav-link {
+            color: #495057;
+        }
+        .top-navbar .nav-link:hover {
+            color: #000;
+        }
+        /* Cards */
+        .card {
+            border-radius: 0.5rem;
+        }
+        .card h5 {
+            font-weight: 600;
+        }
+        /* Tables */
+        table th, table td {
+            vertical-align: middle !important;
+        }
+        .table-actions button {
+            margin-right: 5px;
+        }
+        /* Card Style */
+.card {
+  border: none;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0069d9;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+}
+
+/* Text Links */
+a {
+  color: #007bff;
+}
+
+a:hover {
+  text-decoration: underline;
+}
